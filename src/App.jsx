@@ -10,6 +10,8 @@ import ReactFlow, {
 } from "reactflow";
 import "reactflow/dist/style.css";
 
+import SubscribeBox from "./SubscribeBox.jsx";
+import { subscribeEnabled } from "./config.js";
 import graphDataEs from "./graph.json";
 import graphDataEn from "./graph.en.json";
 
@@ -300,6 +302,12 @@ export default function App() {
               {lang === "es" ? "EN" : "ES"}
             </button>
           </Panel>
+          {/* Después del botón de idioma: en móvil, la tarjeta lo cubre. */}
+          {subscribeEnabled && (
+            <Panel position="top-left" className="subscribe-panel">
+              <SubscribeBox lang={lang} />
+            </Panel>
+          )}
         </ReactFlow>
       </div>
 
