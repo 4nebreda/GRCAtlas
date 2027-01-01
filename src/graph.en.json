@@ -454,7 +454,7 @@
       "label": "CRA (Cyber Resilience Act)",
       "footnotes": [
         "Objectives:\n- Better market security\n- CE marking\n- Vulnerability management\n- Transparency with customers and suppliers\n- Reporting",
-        "Mandatory from 11 December 2027"
+        "Mandatory from 11 December 2027\nReporting actively exploited vulnerabilities and severe incidents has been mandatory since 11 September 2026"
       ]
     },
     {
@@ -466,6 +466,16 @@
         "Vulnerability management plan",
         "Technical conformity documentation",
         "Security update policy"
+      ]
+    },
+    {
+      "id": "148",
+      "label": "AI Act (Artificial Intelligence Act)",
+      "footnotes": [
+        "Objective: safe AI that respects fundamental rights\nApplies to providers and to those who use AI in their professional activity (deployers)",
+        "Risk-based approach:\n- Prohibited practices\n- High-risk: employment, credit, education, biometrics...\n- Transparency: chatbots, synthetic content, deep fakes\n- General-purpose AI models",
+        "Already applies:\n- Prohibitions and AI literacy: 2 February 2025\n- General-purpose models: 2 August 2025\n- Transparency: 2 August 2026",
+        "High-risk, postponed by Regulation (EU) 2026/1744:\n- Annex III: 2 December 2027\n- Annex I products: 2 August 2028"
       ]
     },
     {
@@ -581,6 +591,7 @@
     { "source": "7", "target": "128", "label": "financial\nsector" },
     { "source": "7", "target": "130", "label": "security in services\nsold in the market" },
     { "source": "7", "target": "132", "label": "data\nprotection" },
+    { "source": "7", "target": "148", "label": "AI systems" },
     { "source": "38", "target": "135", "label": "secondary" }
   ]
 }
