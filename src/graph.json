@@ -454,7 +454,7 @@
       "label": "CRA (Cyber Resilience Act)",
       "footnotes": [
         "Objetivos:\n- Mejor seguridad en mercado\n- marcado CE\n- gestión de vulnerabilidades\n- transparencia con clientes - proveedores\n- reportes",
-        "Obligatorio a partir del 11 de diciembre de 2027"
+        "Obligatorio a partir del 11 de diciembre de 2027\nLa notificación de vulnerabilidades aprovechadas activamente e incidentes graves ya es obligatoria desde el 11 de septiembre de 2026"
       ]
     },
     {
@@ -466,6 +466,16 @@
         "Plan de gestión de vulnerabilidades",
         "Documentación técnica de conformidad",
         "Política de actualizaciones de seguridad"
+      ]
+    },
+    {
+      "id": "148",
+      "label": "AI Act (Reglamento de IA)",
+      "footnotes": [
+        "Objetivo: IA segura y respetuosa con los derechos fundamentales\nSe aplica a proveedores y a quienes usan IA en su actividad profesional (responsables del despliegue)",
+        "Enfoque basado en riesgo:\n- Prácticas prohibidas\n- Alto riesgo: empleo, crédito, educación, biometría...\n- Transparencia: chatbots, contenido sintético, ultrafalsificaciones\n- Modelos de IA de uso general",
+        "Ya se aplica:\n- Prohibiciones y alfabetización en IA: 2 de febrero de 2025\n- Modelos de uso general: 2 de agosto de 2025\n- Transparencia: 2 de agosto de 2026",
+        "Alto riesgo, aplazado por el Reglamento (UE) 2026/1744:\n- Anexo III: 2 de diciembre de 2027\n- Productos del anexo I: 2 de agosto de 2028"
       ]
     },
     {
@@ -828,6 +838,11 @@
       "source": "7",
       "target": "132",
       "label": "protección de\ndatos"
+    },
+    {
+      "source": "7",
+      "target": "148",
+      "label": "sistemas de IA"
     },
     {
       "source": "38",
